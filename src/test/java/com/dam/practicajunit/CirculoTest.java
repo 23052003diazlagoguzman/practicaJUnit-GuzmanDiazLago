@@ -101,14 +101,11 @@ public void testSetRadio() {
      * Test of mostrarRadio method, of class Circulo.
      */
     @Test
-    public void testMostrarRadio() {
-        System.out.println("mostrarRadio");
-        Circulo circulito = null;
-        double expResult = 0.0;
-        double result = Circulo.mostrarRadio(circulito);
-        assertEquals(expResult, result, 0);
-        // TODO review the generated test code and remove the default call to fail.
-        fail("The test case is a prototype.");
-    }
+public void testMostrarRadio() {
+    Circulo c = new Circulo(4.0);
+    double esperado = 4.0;
+    double real = Circulo.mostrarRadio(c);
+    assertEquals(esperado, real);
+}
     
 }
