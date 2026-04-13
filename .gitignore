@@ -1,2 +1,18 @@
+<<<<<<< HEAD
 /nbproject/
 /target/
+=======
+# Carpeta de compilación
+target/
+
+# Archivos compilados
+*.class
+
+# Logs
+*.log
+
+# IDE
+.idea/
+*.iml
+.vscode/
+>>>>>>> feature/circuloMayor

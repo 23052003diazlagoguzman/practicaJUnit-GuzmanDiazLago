@@ -88,6 +88,14 @@ public void testSetRadio() {
     /**
      * Test of mostrarNombre method, of class Circulo.
      */
+
+@Test
+public void testMayorCirculo() {
+    Circulo c1 = new Circulo(3);
+    Circulo c2 = new Circulo(7);
+    Circulo resultado = Circulo.mayorCirculo(c1, c2);
+    assertEquals(c2, resultado);
+}
     
 
     /**
@@ -100,5 +108,10 @@ public void testMostrarRadio() {
     double real = Circulo.mostrarRadio(c);
     assertEquals(esperado, real);
 }
+
+    /**
+     * Test of mostrarNombre method, of class Circulo.
+     */
+    
     
 }
