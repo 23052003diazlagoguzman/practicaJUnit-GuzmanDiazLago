@@ -57,15 +57,12 @@ public void testCalcularArea() {
      * Test of calcularPerimetro method, of class Circulo.
      */
     @Test
-    public void testCalcularPerimetro() {
-        System.out.println("calcularPerimetro");
-        Circulo instance = new Circulo();
-        double expResult = 0.0;
-        double result = instance.calcularPerimetro();
-        assertEquals(expResult, result, 0);
-        // TODO review the generated test code and remove the default call to fail.
-        fail("The test case is a prototype.");
-    }
+public void testCalcularPerimetro() {
+    Circulo c = new Circulo(2);
+    double esperado = 2 * Math.PI * 2;
+    double real = c.calcularPerimetro();
+    assertEquals(esperado, real, 0.01);
+}
 
     /**
      * Test of getRadio method, of class Circulo.
