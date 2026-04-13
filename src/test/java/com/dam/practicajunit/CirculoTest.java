@@ -85,14 +85,11 @@ public void testGetRadio() {
      * Test of setRadio method, of class Circulo.
      */
     @Test
-    public void testSetRadio() {
-        System.out.println("setRadio");
-        double radio = 0.0;
-        Circulo instance = new Circulo();
-        instance.setRadio(radio);
-        // TODO review the generated test code and remove the default call to fail.
-        fail("The test case is a prototype.");
-    }
+public void testSetRadio() {
+    Circulo c = new Circulo(3);
+    c.setRadio(7);
+    assertEquals(7.0, c.getRadio(), 0.0);
+}
 
     /**
      * Test of mostrarNombre method, of class Circulo.
