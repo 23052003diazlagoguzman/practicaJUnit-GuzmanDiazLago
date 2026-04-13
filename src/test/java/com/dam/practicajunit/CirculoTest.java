@@ -74,15 +74,12 @@ public void testConstructorVacio() {
      * Test of getRadio method, of class Circulo.
      */
     @Test
-    public void testGetRadio() {
-        System.out.println("getRadio");
-        Circulo instance = new Circulo();
-        double expResult = 0.0;
-        double result = instance.getRadio();
-        assertEquals(expResult, result, 0);
-        // TODO review the generated test code and remove the default call to fail.
-        fail("The test case is a prototype.");
-    }
+public void testGetRadio() {
+    Circulo c = new Circulo(5);
+    double esperado = 5;
+    double real = c.getRadio();
+    assertEquals(esperado, real, 0.0);
+}
 
     /**
      * Test of setRadio method, of class Circulo.
