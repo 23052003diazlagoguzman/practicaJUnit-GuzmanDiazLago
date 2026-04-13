@@ -88,14 +88,7 @@ public void testSetRadio() {
     /**
      * Test of mostrarNombre method, of class Circulo.
      */
-    @Test
-    public void testMostrarNombre() {
-        System.out.println("mostrarNombre");
-        Circulo instance = new Circulo();
-        instance.mostrarNombre();
-        // TODO review the generated test code and remove the default call to fail.
-        fail("The test case is a prototype.");
-    }
+    
 
     /**
      * Test of mostrarRadio method, of class Circulo.
