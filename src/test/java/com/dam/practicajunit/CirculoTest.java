@@ -46,15 +46,12 @@ public void testConstructorVacio() {
      * Test of calcularArea method, of class Circulo.
      */
     @Test
-    public void testCalcularArea() {
-        System.out.println("calcularArea");
-        Circulo instance = new Circulo();
-        double expResult = 0.0;
-        double result = instance.calcularArea();
-        assertEquals(expResult, result, 0);
-        // TODO review the generated test code and remove the default call to fail.
-        fail("The test case is a prototype.");
-    }
+public void testCalcularArea() {
+    Circulo c = new Circulo(1);
+    double esperado = Math.PI * 1 * 1;
+    double real = c.calcularArea();
+    assertEquals(esperado, real, 0.0);
+}
 
     /**
      * Test of calcularPerimetro method, of class Circulo.
